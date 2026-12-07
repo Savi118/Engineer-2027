@@ -39,6 +39,7 @@ Now the code communicates meaning directly:
 
 > [!REMEMBER]
 > An object is a collection of properties, where each property has a key and a value.
+> Property keys are strings or symbols.
 
 ## Accessing properties
 There are two common ways.
@@ -210,4 +211,3 @@ Jordan
 2. Same reason. But shallow copy creates a new outer object and copies the property values into it.For primitive-valued properties, those values are copied directly. For object-values properties, the references are copied.
 
 */
-
