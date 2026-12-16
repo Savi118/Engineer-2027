@@ -14,6 +14,7 @@ Answer in your own words.
 Why did you separate validateRecords() from the statistical functions?
 What problems might occur if every statistical function independently validated all records?
 - We seperate validateRecords() because there are so many statistical functions in program and if each of them independently validate records it would be so much work load on program and same chunk of code is being reused multiple times for the same kind of result so making a seperate function which only work is to validate records and filter our validRecords and invalidRecords and message if something went wrong it would be better for program and efficiency of code becomes better.
+However, performance improvement is not guaranteed in every architecture. The important benefit is that validation happens at a defined boundary.
 
 ** Q2. Partial validation
 
@@ -161,14 +162,16 @@ Questions :
 - It still returns NaN because .reduce returns 0 because the array has no element,the callback never runs and return initial value but 0 / 0 returns NaN.
 
 4. What validation assumptions does this function make?
-- That the array of records passed to this function has 
-1. All the records are valid.
-2. record.step is available to each record.
-3. record.step is positive safe integer.
+- That the array of records passed to this function has -
+1. records is an array.
+2. Each record is a non-null object.
+3. Each record has a numeric steps property.
+4. The step values are suitable for arithmetic.
+5. The collection contains at least one record if a meaningful average is expected.
 
 
 5. How would you correct it while keeping its responsibilities focused?
-- First i'm adding a validation logic and use to refined the data into groups like validData and invalidData with reasons and use only valid one into processing then add a edge case where length of validData is 0 then return with 0 then add a explicit return in .reduce() callback.
+- First i'm adding a validator function and use to refined the data into groups like validData and invalidData with reasons and use only valid one into processing then add a edge case where length of validData is 0 then return with 0 then add a explicit return in .reduce() callback.
 
 Part 4 — Independent Engineering Reflection
 Write a short explanation answering:
@@ -187,6 +190,6 @@ I learned to filter out data into groups which in start i didn't recognize now i
 
 I choose to build rules of the application what our application do and how i wanted to store and display data.
 
-Although every topic i will revised so i can clear each topics inside my mind by time not now i will visit every cases so i can learn each thing.
+Although every topic i will revised so i can clear each topics inside my mind by time not now i will visit every cases so i can learn each thing. But one concept is Debugging i still want to practice it more and more.
 
 */
