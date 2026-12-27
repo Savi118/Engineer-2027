@@ -1,7 +1,7 @@
 /*
----------------------------------------------------------
-# 01-String & Text Processing Implementation Assessment |
----------------------------------------------------------
+------------------------------------------------------
+# String & Text Processing Implementation Assessment |
+------------------------------------------------------
 
 ## Mini-project: Skill Profile Processor
 You're building a small text-processing module for a developer profile application.
